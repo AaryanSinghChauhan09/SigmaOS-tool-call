@@ -2,7 +2,6 @@
 use std::env;
 use std::process::ExitCode;
 
-
 fn usage() -> ! {
     eprintln!("usage:");
     eprintln!("  tool-call list");
@@ -36,7 +35,12 @@ fn main() -> ExitCode {
         Some("stats") => {
             // Run a probe call so counters are nonzero, then report.
             let _ = reg.call("time", "");
-            println!("tools={} calls={} errors={}", reg.names().len(), reg.call_count(), reg.error_count());
+            println!(
+                "tools={} calls={} errors={}",
+                reg.names().len(),
+                reg.call_count(),
+                reg.error_count()
+            );
         }
         _ => usage(),
     }
