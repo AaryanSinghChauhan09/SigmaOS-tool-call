@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tool-call-maintenance
-description: Maintain SigmaOS-tool-call (system): Tool call component for SigmaOS
+description: "Maintain SigmaOS-tool-call (system): Tool call component for SigmaOS"
 ---
 
 # SigmaOS-tool-call Maintenance & Parity Skill
