@@ -7,7 +7,7 @@ description = "pluggable tool registry and dispatcher"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tool-call"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
