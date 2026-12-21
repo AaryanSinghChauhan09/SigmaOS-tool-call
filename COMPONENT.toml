@@ -3,7 +3,7 @@ name = "SigmaOS-tool-call"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Tool call component for SigmaOS"
+description = "pluggable tool registry and dispatcher"
 upstream = []
 
 [contract]
