@@ -1,6 +1,6 @@
 # SigmaOS-tool-call Component Wiki
 
-Tool call component for SigmaOS
+pluggable tool registry and dispatcher
 
 ## Component contract
 
