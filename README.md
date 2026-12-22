@@ -1,6 +1,6 @@
 # SigmaOS-tool-call
 
-- **Description:** Tool call component for SigmaOS
+- **Description:** pluggable tool registry and dispatcher
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~347 non-empty LOC
 - **Tests:** `tests/` present

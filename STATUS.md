@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Tool call component for SigmaOS
+- **Description:** pluggable tool registry and dispatcher
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tool-call` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
