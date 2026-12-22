@@ -4,7 +4,7 @@ pluggable tool registry and dispatcher
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tool-call`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
