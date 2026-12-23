@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-tool-call` code, tests, manifests, or
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-tool-call" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
